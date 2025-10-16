@@ -22,6 +22,7 @@ class ProductModule extends FetchFactory<ProductInterface[]> {
   async getProducts(
     asyncDataOptions?: AsyncDataOptions<ProductInterface[]>
   ) {
+    console.log('getProducts')
     return useAsyncData(
       () => {
         const fetchOptions: FetchOptions<'json'> = {
