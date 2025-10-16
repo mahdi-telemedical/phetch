@@ -3,7 +3,7 @@ import type { AsyncDataOptions } from '#app'
 
 import FetchFactory from '../factory'
 
-type IProduct = {
+type ProductInterface = {
   id: number;
   title: string;
   price: number;
@@ -16,11 +16,11 @@ type IProduct = {
   }
 }
 
-class ProductModule extends FetchFactory<IProduct[]> {
+class ProductModule extends FetchFactory<ProductInterface[]> {
   private RESOURCE: string = '/products'
 
   async getProducts(
-    asyncDataOptions?: AsyncDataOptions<IProduct[]>
+    asyncDataOptions?: AsyncDataOptions<ProductInterface[]>
   ) {
     return useAsyncData(
       () => {
