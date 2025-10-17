@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 
 const LoginForm = (props) => {
+    console.log("Rendering LoginForm");
     const [username, setUsername] = useState("");
     const [password, setPassword] = useState("");
     const [error, setError] = useState("");

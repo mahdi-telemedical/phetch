@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 function ProductList() {
+    console.log("Rendering ProductList");
     const [products, setProducts] = useState([]);
     const [searchTerm, setSearchTerm] = useState("");
     const [sortBy, setSortBy] = useState("name");
